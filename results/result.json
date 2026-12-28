@@ -1,0 +1,17 @@
+{
+ "name": "unsb_destseg",
+ "group": "B8",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, AUROC >= 0.6",
+ "metric": "AUROC",
+ "value": 0.8595,
+ "chance": 0.5,
+ "first10_loss": 0.61464,
+ "last10_loss": 0.20236,
+ "gpu_h": 0.02,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-29 07:42",
+ "notes": "DeSTSeg (Zhang et al. 2023): denoising student (random ResNet-18) maps cut-paste synthetic anomalies to the teacher's clean features (cosine), segmentation head on the teacher x student product maps trained with the synthetic masks (focal + L1) after half the steps; score = mean of the top 1 % segmentation probabilities; 7433 normal train crops, test 6699 (4848 anomalous), 4000 steps; seed 777"
+}
